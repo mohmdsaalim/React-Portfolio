@@ -4,8 +4,7 @@ import IntroQuote from "./Pages/IntroQuote";
 import Projects from "./Pages/Projects";
 import AboutCinematic from "./Pages/AboutCinematic";
 import ClampHero from "./Pages/ClampHero";
-import ImageOverlay from "./Pages/AboutOVerlay";
-import About from "./Pages/About";
+
 
 function App() {
   return (
@@ -24,6 +23,7 @@ function App() {
       <section id="about">
         <ClampHero/>
       </section>
+
        <section id="overlay">
      <AboutCinematic/>
       </section>
@@ -31,6 +31,7 @@ function App() {
       <section id="projects">
         <Projects />
       </section>
+
     </div>
   );
 }

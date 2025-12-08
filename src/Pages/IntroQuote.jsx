@@ -21,7 +21,7 @@ const IntroQuote = () => {
       ease: "none",
       scrollTrigger: {
         trigger: section,
-        start: "top 36%",
+        start: "top 33%",
         end: () => `+=${wrapper.scrollWidth}`,
         pin: true,
         scrub: true,

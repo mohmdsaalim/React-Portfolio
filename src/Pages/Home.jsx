@@ -87,7 +87,7 @@ const Home = () => {
       {/* 🖤 BLACK DOT CURSOR */}
       <div
         ref={cursorRef}
-        className="fixed top-0 left-0 w-3.5 h-3.5 bg-black rounded-full pointer-events-none z-[9999]"
+        className="fixed top-0 left-0 w-3.5 h-3.5 bg-black rounded-full pointer-events-none z-9999"
       />
     </div>
   );

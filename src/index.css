@@ -1,6 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap');
 @import "tailwindcss";
 /* Example using Cinzel for cinematic look */
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap');
 
 .cinematic-font {
   font-family: 'Cinzel', serif;

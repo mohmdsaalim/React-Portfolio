@@ -2,7 +2,7 @@ import React, { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "@studio-freight/lenis";
-import MainVdo from "../assets/MainVdo.mp4";
+import MainVdo from "../assets/MainVdo.MP4";
 
 gsap.registerPlugin(ScrollTrigger);
 

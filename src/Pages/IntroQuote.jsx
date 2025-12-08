@@ -145,7 +145,7 @@ const IntroQuote = () => {
 
       {/* QUOTE */}
       <div ref={wrapperRef} className="whitespace-nowrap px-[10vw]">
-      <h1 className="inline-block text-[14vw] leading-[0.85] font-semibold tracking-tight text-black bg-white px-[1.1vw] py-0">
+      <h1 className="inline-block text-[14vw] leading-[0.85] font-semibold tracking-tight text-black bg-white">
           SIMPLE • TIMELESS • INTENTIONAL • CALM
         </h1>
       </div>
